@@ -13,7 +13,6 @@ layout: default
         <p>{{ page.type }}, <i>{{ page.venue }}</i>, {{ page.date | date: "%Y" }}</p>
         {% elsif page.collection == 'publications' %}
         <p>{{ page.authors }}<br><i>{{ page.venue }}</i>, {{ page.date | date: "%Y" }}</p>
-        <p class="pub__result"><strong>Key result:</strong> {{ page.result }}</p>
         {% endif %}
       </header>
       {% endif %}
