@@ -111,3 +111,6 @@ video, .card img { display: block; width: 100%; height: auto; }
   .gallery { grid-template-columns: 1fr 1fr; gap: 0.5em; }
   .gallery img { height: 130px; }
 }
+
+/* Previous and Next buttons */
+.pagination--pager:not(.disabled) { color: $link-color; }

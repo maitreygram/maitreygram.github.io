@@ -1,7 +1,22 @@
 {% include base_path %}
-{% if page.previous or page.next %}
-<nav class="pagination" aria-label="More pages">
-  {% if page.previous %}<a href="{{ base_path }}{{ page.previous.url }}" class="pagination--pager" title="{{ page.previous.title | strip_html | escape_once }}">Older</a>{% else %}<span class="pagination--pager disabled">Older</span>{% endif %}
-  {% if page.next %}<a href="{{ base_path }}{{ page.next.url }}" class="pagination--pager" title="{{ page.next.title | strip_html | escape_once }}">Newer</a>{% else %}<span class="pagination--pager disabled">Newer</span>{% endif %}
-</nav>
+{% comment %} Papers follow the order of the research page; other pages follow their dates, newest first. {% endcomment %}
+{% if page.collection == "publications" %}
+  {% assign first = site.publications | where: "kind", "publication" | sort: "order" %}
+  {% assign second = site.publications | where: "kind", "workshop" | sort: "order" %}
+  {% assign items = first | concat: second %}
+{% else %}
+  {% assign items = site[page.collection] | sort: "date" | reverse %}
 {% endif %}
+{% assign prev_item = nil %}
+{% assign next_item = nil %}
+{% for item in items %}
+  {% if item.url == page.url %}
+    {% assign i = forloop.index0 %}
+    {% if i > 0 %}{% assign j = i | minus: 1 %}{% assign prev_item = items[j] %}{% endif %}
+    {% assign j = i | plus: 1 %}{% assign next_item = items[j] %}
+  {% endif %}
+{% endfor %}
+<nav class="pagination" aria-label="More pages">
+  {% if prev_item %}<a href="{{ base_path }}{{ prev_item.url }}" class="pagination--pager" title="{{ prev_item.title | strip_html | escape_once }}">Previous</a>{% else %}<span class="pagination--pager disabled">Previous</span>{% endif %}
+  {% if next_item %}<a href="{{ base_path }}{{ next_item.url }}" class="pagination--pager" title="{{ next_item.title | strip_html | escape_once }}">Next</a>{% else %}<span class="pagination--pager disabled">Next</span>{% endif %}
+</nav>

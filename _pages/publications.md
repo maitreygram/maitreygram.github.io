@@ -8,7 +8,16 @@ description: "Publications by Maitrey Gramopadhye on human-robot interaction, ro
 
 You can also find my papers on [Google Scholar]({{ site.author.googlescholar }}).
 
-{% assign pubs = site.publications | reverse %}
+## Publications
+
+{% assign pubs = site.publications | where: "kind", "publication" | sort: "order" %}
+{% for pub in pubs %}
+{% include publication-item.html pub=pub full=true %}
+{% endfor %}
+
+## Workshop Publications
+
+{% assign pubs = site.publications | where: "kind", "workshop" | sort: "order" %}
 {% for pub in pubs %}
 {% include publication-item.html pub=pub full=true %}
 {% endfor %}
