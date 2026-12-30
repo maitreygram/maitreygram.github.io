@@ -5,10 +5,10 @@ redirect_from:
   - /about.html
 ---
 
-I am a PhD candidate in [Computer Science](https://cs.unc.edu) at the [University of North Carolina at Chapel Hill](https://www.unc.edu), advised by Prof. [Daniel Szafir](https://cs.unc.edu/person/daniel-szafir). I work on human-robot interaction and robot learning. In particular, my research is focused on making foundation-model plans executable on robots, and I build systems that let non-experts program long-horizon robot tasks.
+I am a PhD candidate in [Computer Science](https://cs.unc.edu) at the [University of North Carolina at Chapel Hill](https://www.unc.edu), advised by Prof. [Daniel Szafir](https://cs.unc.edu/person/daniel-szafir). I work on human-robot interaction and robot learning. In particular, my research is focused on making foundation-model plans executable on robots and building systems that let non-experts program long-horizon robot tasks.
 {: .lead}
 
-I am on the industry job market and am looking for **research scientist, applied scientist and research engineer roles** in the US. Please [reach out](mailto:maitrey@cs.unc.edu) if you think I can be a good fit.
+I am on the industry job market and am looking for **Research Scientist, Applied Scientist and Research Engineer roles** in the US. Please [reach out](mailto:maitrey@cs.unc.edu) if you think I can be a good fit.
 
 ## Current Research Focus
 
