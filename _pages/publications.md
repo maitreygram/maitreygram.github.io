@@ -3,21 +3,14 @@ layout: archive
 title: "Research"
 permalink: /publications/
 author_profile: true
+description: "Publications by Maitrey Gramopadhye on human-robot interaction, robot task planning with language models, and augmented reality interfaces for robots."
 ---
 
+You can also find my papers on [Google Scholar]({{ site.author.googlescholar }}).
 
-<style>
-a:link {
-  text-decoration: none;
-}
-</style>
-
-{% if author.googlescholar %}
-  You can also find my articles on <u><a href="{{author.googlescholar}}">my Google Scholar profile</a>.</u>
-{% endif %}
-
-{% include base_path %}
-
-{% for post in site.publications reversed %}
-  {% include archive-single.html %}
+{% assign pubs = site.publications | reverse %}
+{% for pub in pubs %}
+{% include publication-item.html pub=pub full=true %}
 {% endfor %}
+
+<p class="pub__note"><sup>*</sup> Equal contribution</p>

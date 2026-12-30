@@ -1,0 +1,14 @@
+{% include base_path %}
+{% assign pub = include.pub %}
+<article class="pub">
+  <div class="pub__teaser">
+    <img src="{% unless pub.teaser contains "://" %}{{ base_path }}{% endunless %}{{ pub.teaser }}" alt="{{ pub.teaser_alt }}" loading="lazy">
+  </div>
+  <div class="pub__text">
+    <h3 class="pub__title"><a href="{{ base_path }}{{ pub.url }}">{{ pub.title }}</a></h3>
+    <p class="pub__authors">{{ pub.authors }}</p>
+    <p class="pub__venue">{% if include.full %}{{ pub.venue }}, {{ pub.date | date: "%Y" }}{% else %}{{ pub.venue_short }}{% endif %}</p>
+    <p class="pub__result">{{ pub.result }}</p>
+    {% if include.full %}<p class="pub__links"><a href="{{ base_path }}{{ pub.url }}">Details</a>{% if pub.paperurl %} &middot; <a href="{% unless pub.paperurl contains "://" %}{{ base_path }}{% endunless %}{{ pub.paperurl }}">Paper</a>{% endif %}{% if pub.codeurl %} &middot; <a href="{{ pub.codeurl }}">Code</a>{% endif %}</p>{% endif %}
+  </div>
+</article>
