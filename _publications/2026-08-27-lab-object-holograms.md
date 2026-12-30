@@ -2,7 +2,7 @@
 title: "Comparative Evaluation of 3D Reconstruction Methods for Immersive Visualization of Laboratory Objects"
 collection: publications
 kind: publication
-order: 3
+order: 2
 permalink: /publications/lab-object-holograms
 authors: Brian De La Cruz<sup>*</sup>, Aaron Y. Zhao<sup>*</sup>, <b>Maitrey Gramopadhye</b>, Sawyer J. Lazar, Xianming Tan, Daniel Szafir, David S. Lawrence
 excerpt: 'In this paper, we compare four 3D reconstruction methods (photogrammetry, a NeRF-based method, Gaussian splatting and LiDAR) for creating realistic holograms of laboratory objects for education.'
