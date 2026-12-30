@@ -28,7 +28,7 @@ In this work, we present the design and evaluation of an immersive Cyber-Physica
 <div class="row">
   <div class="column" style="width: 50%;">
     <div class="card">
-      <video controls preload="metadata">
+      <video controls preload="metadata" poster="/images/control_room_spot.jpg">
         <source src="/videos/control_room_spot.mp4" type="video/mp4">
       Your browser does not support this video.
       </video>
